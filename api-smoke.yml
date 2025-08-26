@@ -1,0 +1,18 @@
+
+tests:
+  - name: GitHub API reachable
+    url: https://api.github.com
+    method: GET
+    headers:
+      User-Agent: api-smoke
+    expect:
+      status: 200
+      time_lt_ms: 3000
+  - name: JSONPlaceholder todo
+    url: https://jsonplaceholder.typicode.com/todos/1
+    method: GET
+    expect:
+      status: 200
+      json:
+        - { path: id, op: eq, value: 1 }
+        - { path: title, op: exists }

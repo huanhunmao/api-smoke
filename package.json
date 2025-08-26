@@ -1,0 +1,29 @@
+{
+  "name": "api-smoke",
+  "version": "0.1.0",
+  "description": "\ud83d\udd25 Tiny API smoke testing CLI. YAML in, HTTP out. Asserts status/json/time. CI-friendly.",
+  "bin": {
+    "api-smoke": "bin/cli.js"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "node bin/cli.js --help",
+    "run": "node bin/cli.js run",
+    "init": "node bin/cli.js init"
+  },
+  "keywords": [
+    "api",
+    "smoke",
+    "testing",
+    "yaml",
+    "ci",
+    "http"
+  ],
+  "author": "Open Source Community",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "minimist": "^1.2.8",
+    "yaml": "^2.5.1"
+  }
+}
